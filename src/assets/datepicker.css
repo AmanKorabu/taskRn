@@ -1,0 +1,66 @@
+/* Container */
+.date-time-container {
+  display: flex;
+  flex-direction: column;
+  max-width: 280px;
+  font-family: Arial, sans-serif;
+}
+
+/* Label */
+.label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+/* Input box */
+.date-input {
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+.date-input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 5px rgba(74, 144, 226, 0.3);
+}
+
+/* Calendar popup */
+.custom-calendar {
+  border-radius: 8px;
+  font-size: 14px;
+  padding: 8px;
+}
+
+/* Calendar header */
+.react-datepicker__header {
+  background-color: #4a90e2;
+  border-bottom: none;
+  padding-top: 8px;
+  color: white;
+  border-radius: 8px 8px 0 0;
+}
+
+/* Selected day */
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected {
+  background-color: #4a90e2 !important;
+  color: white !important;
+}
+
+/* Time list */
+.react-datepicker__time-list {
+  padding: 0;
+  border-left: 1px solid #ccc;
+}
+
+/* Hover effect */
+.react-datepicker__day:hover {
+  background-color: #e6f0ff;
+}

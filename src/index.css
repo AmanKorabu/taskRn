@@ -1,0 +1,284 @@
+/* -------------------------
+   RESET & BASE
+------------------------- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-image: url('./assets/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdjEwMTYtYy0wOF8xLWtzaDZtemEzLmpwZw.webp');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* -------------------------
+   FORM CONTAINER (Blur Effect)
+------------------------- */
+.form1 {
+  max-width: 650px;
+  margin: 50px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.1); /* transparent */
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(12px); /* blur effect */
+  -webkit-backdrop-filter: blur(12px); /* Safari support */
+  border: 1px solid rgba(255, 255, 255, 0.3); /* subtle border */
+  color: #151313; /* text color inside form */
+}
+
+/* -------------------------
+   FORM HEADINGS
+------------------------- */
+.form1 h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #fff;
+}
+
+/* Labels */
+.form1 label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #f5efef;
+}
+.residential-options {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.residential-options label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: normal;
+}
+
+/* Inputs, selects, and buttons EXCLUDING DatePicker input */
+.form1 input:not(.react-datepicker__input-container input),
+.form1 select,
+.form1 button {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+  transition: border 0.3s ease;
+}
+
+.form1 input:focus:not(.react-datepicker__input-container input),
+.form1 select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* File input */
+.form1 input[type="file"] {
+  padding: 5px;
+}
+
+/* Submit button */
+.form1 .btnSubmit {
+  background: #007bff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.form1 .btnSubmit:hover {
+  background: #0056b3;
+}
+
+/* Gender options */
+.form1 .gender-options {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 15px;
+}
+
+.form1 .gender-options label {
+  font-weight: normal;
+  display: flex;
+  cursor: pointer;
+}
+
+/* Searchable dropdown */
+.form1 .search-dropdown {
+  margin-bottom: 15px;
+}
+
+.form1 .search-dropdown .css-1s2u09g-control {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.form1 .search-dropdown .css-1pahdxg-control {
+  border-color: #007bff;
+  box-shadow: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .form1 {
+    padding: 15px;
+  }
+
+  .form1 input,
+  .form1 select,
+  .form1 button {
+    font-size: 13px;
+    padding: 8px;
+  }
+}
+
+/* Address label & textarea */
+label[for="address"] {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+textarea#address {
+  width: 100%;
+  min-height: 80px;
+  resize: vertical;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  line-height: 1.5;
+  outline: none;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+textarea#address:focus {
+  border-color: #007BFF;
+  box-shadow: 0 0 4px rgba(0, 123, 255, 0.3);
+}
+
+.word-limit {
+  font-size: 12px;
+  color: #c74343;
+  text-align: right;
+  margin-top: 3px;
+}
+
+/* -------------------------
+   DATE PICKER STYLING
+------------------------- */
+.react-datepicker-wrapper {
+  width: 100%;
+}
+
+.react-datepicker__input-container input {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.react-datepicker__input-container input:focus {
+  border-color: #007bff;
+  box-shadow: 0px 0px 4px rgba(0, 123, 255, 0.4);
+  outline: none;
+}
+
+/* Calendar container */
+.react-datepicker {
+  font-size: 14px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+  background-color: white;
+}
+
+/* Header */
+.react-datepicker__header {
+  background-color: #007bff;
+  color: white;
+  border-bottom: none;
+}
+
+/* Month navigation arrows */
+.react-datepicker__navigation {
+  top: 12px;
+  line-height: 2rem;
+}
+
+.react-datepicker__navigation--previous {
+  left: 10px;
+}
+
+.react-datepicker__navigation--next {
+  right: 10px;
+}
+
+.react-datepicker__navigation-icon::before {
+  content: '';
+  border-style: solid;
+  border-width: 0 2px 2px 0;
+  /* creates a right/down arrow */
+  border-color: white;
+  /* arrow color */
+  display: inline-block;
+  transform: rotate(45deg);
+  /*rotate to point correctly*/
+  padding: 6px;
+  margin: -102px;
+}
+
+
+/* Days */
+.react-datepicker__day {
+  padding: 7px;
+  margin: 2px;
+  font-size: 13px;
+}
+
+.react-datepicker__day--selected {
+  background-color: #0056b3 !important;
+  color: white !important;
+  border-radius: 50%;
+}
+
+.react-datepicker__day--keyboard-selected {
+  background-color: #003d80 !important;
+  color: white !important;
+}
+
+/* Time picker */
+.react-datepicker__time-container {
+  border-left: 1px solid #ddd;
+}
+
+.react-datepicker__time-list-item {
+  padding: 6px 8px;
+}
+
+.react-datepicker__time-list-item--selected {
+  background-color: #007bff !important;
+  color: white !important;
+}
+
+.react-datepicker__time-list-item:hover {
+  background-color: #f0f0f0;
+  cursor: pointer;
+}
+
+/* Ensure popup appears above all */
+.react-datepicker-popper {
+  z-index: 9999 !important;
+}
